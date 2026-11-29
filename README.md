@@ -16,7 +16,7 @@ Si no cumple alguna, mantiene su precio base. La comparación es estricta: un pr
 Requiere Python 3 y no necesita librerías externas.
 
 ```bash
-python promocion_menu.py
+python Fase_5_problema_2_Edwin_Higuera.py
 ```
 
 ## Ejemplo de salida
@@ -64,7 +64,7 @@ Conceptos aplicados: matrices, constantes, estructura selectiva con condición c
 
 ## Configuración
 
-La promoción se cambia editando las constantes al inicio de `promocion_menu.py`, sin tocar la lógica:
+La promoción se cambia editando las constantes al inicio de `Fase_5_problema_2_Edwin_Higuera.py`, sin tocar la lógica:
 
 | Constante | Descripción | Valor por defecto |
 |-----------|-------------|-------------------|
